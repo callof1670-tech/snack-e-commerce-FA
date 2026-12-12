@@ -136,13 +136,10 @@ export function SiteHeader() {
           >
             {/* لوگو: تو صفحه‌ی اصلی می‌ره بالای صفحه، تو بقیه‌ی صفحه‌ها برمی‌گرده خونه */}
             <Link href={isHome ? "#top" : "/"} className="flex items-center gap-2">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={siteConfig.logo}
-                alt={siteConfig.name}
-                className="h-12 w-12 object-contain sm:h-14 sm:w-14"
-              />
-              <span className="font-display text-xl font-extrabold tracking-tight">{siteConfig.name}</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-lg font-black text-primary-foreground">
+                {siteConfig.name.charAt(0)}
+              </span >
+              <span className="font-display text-lg font-extrabold tracking-tight sm:text-xl">{siteConfig.name}</span>
             </Link>
 
             <nav className="hidden items-center gap-1 md:flex">
@@ -178,7 +175,7 @@ export function SiteHeader() {
               </Link>
             </nav>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2">
               {!hideHeaderSearch && (
                 <div className="flex items-center">
                   {/* Search bar inline (دسکتاپ) + پیشنهادها */}
@@ -238,7 +235,7 @@ export function SiteHeader() {
               <button
                 type="button"
                 aria-label={isLoggedIn ? "ورود یا ثبت‌نام" : "حساب کاربری"}
-                className='flex h-11 w-11 items-center justify-center rounded-full border bg-card text-foreground shadow-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-secondary hover:shadow-md'
+                className='hidden h-11 w-11 items-center justify-center rounded-full border bg-card text-foreground shadow-sm transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-secondary hover:shadow-md sm:flex'
               >
                 {isLoggedIn ? <User className="h-5 w-5" /> : <LogIn className="h-5 w-5" />}
               </button>
@@ -247,7 +244,7 @@ export function SiteHeader() {
                 type="button"
                 onClick={open}
                 aria-label={`باز کردن سبد، ${count.toLocaleString("fa-IR")} مورد`}
-                className="relative flex h-11 items-center gap-2 rounded-full bg-foreground px-4 text-sm font-bold text-background transition-transform hover:scale-105 active:scale-95"
+                className="relative flex h-11 items-center gap-2 rounded-full bg-foreground px-3 text-sm font-bold text-background transition-transform hover:scale-105 active:scale-95 sm:px-4"
               >
                 <ShoppingBag className="h-4 w-4" />
                 <span className="hidden sm:inline">سبد</span>

@@ -14,10 +14,28 @@ const vazirmatn = Vazirmatn({
 })
 
 export const metadata: Metadata = {
-  title: 'خوش‌مزه — تنقلات و نوشیدنی‌هایی که فرق دارن',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  title: {
+    default: 'خوش‌مزه — تنقلات و نوشیدنی‌هایی که فرق دارن',
+    template: '%s | خوش‌مزه',
+  },
   description:
     'تنقلات و نوشیدنی‌های باحال و رنگارنگ، سریع درِ خونه. نوشابه، چیپس، کیک، کوکی، آبنبات و نوشیدنی انرژی‌زا که عاشقش می‌شی.',
-  generator: 'v0.app',
+  applicationName: 'خوش‌مزه',
+  openGraph: {
+    type: 'website',
+    locale: 'fa_IR',
+    siteName: 'خوش‌مزه',
+    title: 'خوش‌مزه — تنقلات و نوشیدنی‌هایی که فرق دارن',
+    description:
+      'تنقلات و نوشیدنی‌های باحال و رنگارنگ، سریع درِ خونه. نوشابه، چیپس، کیک، کوکی، آبنبات و نوشیدنی انرژی‌زا که عاشقش می‌شی.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'خوش‌مزه — تنقلات و نوشیدنی‌هایی که فرق دارن',
+    description:
+      'تنقلات و نوشیدنی‌های باحال و رنگارنگ، سریع درِ خونه. نوشابه، چیپس، کیک، کوکی، آبنبات و نوشیدنی انرژی‌زا که عاشقش می‌شی.',
+  },
 }
 
 export const viewport: Viewport = {

@@ -261,7 +261,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
                             type="button"
                             onClick={() => setQty(line.product.id, line.qty - 1)}
                             aria-label="کاهش تعداد"
-                            className="rounded-full p-1.5 transition-colors hover:bg-muted"
+                            className="rounded-full p-2 transition-colors hover:bg-muted"
                           >
                             <Minus className="h-3.5 w-3.5" />
                           </button>
@@ -272,7 +272,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
                             type="button"
                             onClick={() => setQty(line.product.id, line.qty + 1)}
                             aria-label="افزایش تعداد"
-                            className="rounded-full p-1.5 transition-colors hover:bg-muted"
+                            className="rounded-full p-2 transition-colors hover:bg-muted"
                           >
                             <Plus className="h-3.5 w-3.5" />
                           </button>

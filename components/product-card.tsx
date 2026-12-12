@@ -150,7 +150,7 @@ export function ProductCard({
             <span
               className={cn(
                 "font-display font-black",
-                compact ? "text-base sm:text-lg" : "text-xl",
+                compact ? "text-sm min-[400px]:text-base sm:text-lg" : "text-xl",
               )}
             >
               {formatPrice(product.price)}
@@ -182,7 +182,7 @@ export function ProductCard({
                 type="button"
                 onClick={() => add(product)}
                 aria-label={`افزودن یک عدد دیگر از ${product.name}`}
-                className="flex h-7 w-7 items-center justify-center rounded-full transition-colors hover:bg-primary/10"
+                className="flex h-8 w-8 items-center justify-center rounded-full transition-colors hover:bg-primary/10"
               >
                 <Plus className="h-4 w-4" />
               </button>
@@ -194,7 +194,7 @@ export function ProductCard({
                   type="button"
                   onClick={() => remove(product.id)}
                   aria-label={`حذف ${product.name} از سبد`}
-                  className="flex h-7 w-7 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-primary/10 hover:text-destructive"
+                  className="flex h-8 w-8 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-primary/10 hover:text-destructive"
                 >
                   <Trash2 className="h-4 w-4" />
                 </button>
@@ -203,7 +203,7 @@ export function ProductCard({
                   type="button"
                   onClick={() => setQty(product.id, qty - 1)}
                   aria-label={`کم کردن یک عدد از ${product.name}`}
-                  className="flex h-7 w-7 items-center justify-center rounded-full transition-colors hover:bg-primary/10"
+                  className="flex h-8 w-8 items-center justify-center rounded-full transition-colors hover:bg-primary/10"
                 >
                   <Minus className="h-4 w-4" />
                 </button>

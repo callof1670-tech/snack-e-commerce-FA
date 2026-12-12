@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "اسم برند",
+  name: "خوش‌مزه",
   logo: "/images/logo.png",
   hero: {
     badge: "هر هفته محصولات تازه",

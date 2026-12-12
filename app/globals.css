@@ -174,3 +174,13 @@ body {
   .text-balance { text-wrap: balance; }
   .text-pretty { text-wrap: pretty; }
 }
+
+/* موبایل: اینپوت‌ها حداقل ۱۶ پیکسل باشن تا آیفون موقع فوکوس صفحه رو زوم نکنه */
+@media (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
