@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { Check, Minus, Plus, Star, Trash2 } from "lucide-react"
 import { accentBg, accentSolid, packSizeAccent, formatPrice, type Product } from "@/lib/products"
 import { useCart } from "@/components/cart"
